@@ -1,0 +1,104 @@
+body {
+    margin: 0px;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    justify-content: center;
+    background-image: url(https://images.pexels.com/photos/1054201/pexels-photo-1054201.jpeg);
+    background-size: cover;
+    overflow: hidden;
+}
+
+
+h2 {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 14px;
+    text-align: center;
+    color: white;
+}
+
+.clock {
+    display: flex;
+}
+
+.clock div {
+    margin: 5px;
+    position: relative;
+}
+
+.clock span {
+    width: 100px;
+    height: 80px;
+    background: slateblue;
+    opacity: 0,8;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.clock .text {
+    height: 30px;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    background: darkblue;
+    opacity: 0.8;
+}
+
+@media (max-width: 600px) {
+    h2 {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+    .clock {
+        flex-direction: column;
+        align-items: center;
+    }
+    .clock span {
+        width: 100px;
+        height: 80px;
+        font-size: 40px;
+    }
+    .clock .text {
+        height: 25px;
+        font-size: 8px;
+    }
+}
+
+@media (max-width: 220px) {
+
+    body {
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        overflow: hidden; /* garante sem scroll */
+    }
+
+    h2 {
+        display: none; /* título some no watch */
+    }
+
+    .clock {
+        flex-direction: row; /* tudo lado a lado */
+        gap: 4px;
+    }
+
+    .clock span {
+        width: 40px;
+        height: 45px;
+        font-size: 22px;
+        transform: none; /* remove bug de escala */
+    }
+
+    .clock .text {
+        display: none; /* remove labels */
+    }
+}
+
+
